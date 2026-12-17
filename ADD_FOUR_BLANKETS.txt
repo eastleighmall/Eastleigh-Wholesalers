@@ -1,0 +1,11 @@
+EASTLEIGH WHOLESALERS — FOUR NEW BLANKETS
+
+Added products 48–51, all KSh 700 each, using the four original photos supplied.
+Category: Home & Living.
+
+IMPORTANT — LIVE SUPABASE CATALOGUE
+The storefront loads products from Supabase when the database contains products. To make these four appear on the live website, open Supabase → SQL Editor, paste/run the contents of supabase/add-four-blankets.sql once. This adds only products 48–51; it does not change authentication, customer accounts, admin access, or existing products.
+
+Then upload the complete extracted website folder to the existing GitHub repository, replacing the matching website files and adding the new image assets and SQL file. Keep the supabase-config.js values unchanged.
+
+If you do not run the SQL, the new products will only appear when the website is using its local products.json fallback.

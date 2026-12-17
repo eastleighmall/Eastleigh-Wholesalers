@@ -1,0 +1,9 @@
+EASTLEIGH WHOLESALERS — NO EMAIL CONFIRMATION
+
+The signup form requires: full name, email, phone number, password and confirm password. Passwords must match.
+
+IMPORTANT: Before this works without a confirmation email, open Supabase Dashboard → Authentication → Providers → Email and turn OFF “Confirm email”, then Save. Supabase dashboard settings are not changed by uploading website files.
+
+After this setting is off, new customers can create an account and enter the shop immediately. Existing accounts are not deleted. Email addresses are not verified, so mistyped or fake email addresses can be used.
+
+WhatsApp contact updated to +254 734 721068 (wa.me/254734721068), including the header icon and checkout/support messages. Existing products, Google sign-in, admin dashboard and Supabase configuration are retained.

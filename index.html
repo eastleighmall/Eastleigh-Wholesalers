@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171717">
+<meta name="description" content="Shop sneakers, clothes and accessories at Eastleigh Wholesalers. Order directly through WhatsApp in Kenya.">
+<title>Eastleigh Wholesalers | Shop Smart, Live Better</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body><div class="ew-page-loader" id="ewPageLoader" aria-live="polite" aria-label="Loading Eastleigh Wholesalers" aria-hidden="true"><div class="ew-loader-card"><img class="ew-loader-logo" src="assets/brand/eastleigh-wholesalers-logo.jpg" alt="Eastleigh Wholesalers"><div class="ew-loader-ring" role="status"></div><div class="ew-loader-label">EASTLEIGH WHOLESALERS</div><div class="ew-loader-sub">Loading, please wait…</div></div></div>
+
+<div class="topline">EASTLEIGH WHOLESALERS <span>Fashion • Sneakers • Accessories</span><span>Kenya</span></div>
+<header class="site-header">
+  <a class="brand" href="index.html"><img class="brand-logo" src="assets/brand/eastleigh-wholesalers-logo.jpg" alt="Eastleigh Wholesalers logo"><span class="brand-copy">EASTLEIGH <b>WHOLESALERS</b><small>FASHIONABLE · WHOLESALE PRICES</small></span></a>
+  <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Search shoes, clothes and more..." aria-label="Search products"><button aria-label="Search">⌕</button></form>
+  <button class="cart-link" type="button" onclick="openCart()">🛒 <span>Cart</span> <b id="cartCount">0</b></button>
+  <a class="header-whatsapp" href="https://wa.me/254734721068" target="_blank" rel="noopener" aria-label="Chat with Eastleigh Wholesalers on WhatsApp"><span class="header-whatsapp-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" focusable="false"><path fill="currentColor" d="M16.04 3C8.9 3 3.1 8.75 3.1 15.83c0 2.27.6 4.48 1.74 6.43L3 29l6.93-1.8a13.1 13.1 0 0 0 6.1 1.52h.01c7.13 0 12.93-5.76 12.93-12.84A12.75 12.75 0 0 0 16.04 3Zm0 23.54h-.01a10.8 10.8 0 0 1-5.5-1.5l-.4-.23-4.11 1.07 1.1-3.98-.26-.41a10.57 10.57 0 0 1-1.64-5.66c0-5.9 4.86-10.7 10.83-10.7 2.9 0 5.62 1.12 7.67 3.16a10.54 10.54 0 0 1 3.17 7.54c0 5.9-4.86 10.71-10.85 10.71Zm5.95-8.02c-.33-.16-1.94-.95-2.24-1.06-.3-.11-.52-.16-.74.16-.22.33-.85 1.06-1.04 1.28-.19.22-.38.25-.71.08-.33-.16-1.39-.5-2.65-1.6-.98-.85-1.64-1.9-1.83-2.23-.19-.33-.02-.5.14-.66.15-.14.33-.38.49-.57.16-.19.22-.33.33-.55.11-.22.05-.41-.03-.57-.08-.16-.74-1.77-1.01-2.42-.27-.63-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.72s1.17 3.16 1.33 3.38c.16.22 2.3 3.5 5.57 4.9.78.34 1.39.54 1.87.69.79.25 1.5.22 2.06.13.63-.1 1.94-.79 2.21-1.55.27-.76.27-1.41.19-1.55-.08-.14-.3-.22-.63-.38Z"/></svg></span><span><small>WhatsApp us</small><b>+254 734 721068</b></span></a>
+</header>
+<nav class="nav"><a class="active" href="index.html">Home</a><a href="#products" data-category="Shoes">Shoes</a><a href="#products" data-category="Clothes">Clothes</a><a href="#products" data-category="Accessories">Accessories</a><a href="#products" data-category="Home & Living">Home &amp; Living</a><a href="#how-to-order">How to order</a></nav>
+<main>
+<section class="hero">
+ <div class="hero-copy"><p class="eyebrow">YOUR STYLE. YOUR MOVE.</p><h1>LOOK GOOD.<br><em>FEEL GREAT.</em></h1><p>Fresh sneakers, clothes and accessories — all in one place.</p><a class="btn" href="#products">Shop collection <span>→</span></a><div class="hero-note">LOCAL SHOPPING • EASY WHATSAPP ORDERS</div></div>
+ <div class="hero-art hero-slider" aria-label="Featured Eastleigh Wholesalers products">
+  <div class="orange-disc"></div>
+  <div class="hero-photo-frame"><img id="heroSlideImage" src="assets/products/red-black-sneakers.jpg" alt="Featured Eastleigh Wholesalers product"></div>
+  <div class="hero-slide-tag">EASTLEIGH WHOLESALERS <span>NEW STYLE</span></div>
+  <div class="hero-caption" id="heroSlideCaption">FRESH PICKS<br><b>JUST FOR YOU</b></div>
+  <div class="hero-dots" id="heroSlideDots" aria-label="Featured product slides"></div>
+</div>
+</section>
+<section class="trust-row"><div>✓ <span><b>Real product photos</b><small>Photos supplied by the shop</small></span></div><div>✓ <span><b>Order on WhatsApp</b><small>Confirm before paying</small></span></div><div>✓ <span><b>Kenya delivery</b><small>Delivery details confirmed by chat</small></span></div></section>
+<section class="section" id="products">
+ <div class="section-head"><div><p class="eyebrow">THE COLLECTION</p><h2>Find your next favourite</h2></div><span id="resultCount" class="muted"></span></div>
+ <div class="filters"><button class="filter active" data-filter="All">All products</button><button class="filter" data-filter="Shoes">Shoes</button><button class="filter" data-filter="Clothes">Clothes</button><button class="filter" data-filter="Accessories">Accessories</button><button class="filter" data-filter="Home &amp; Living">Home &amp; Living</button></div>
+ <div class="product-grid" id="productGrid"></div>
+</section>
+<section class="how" id="how-to-order"><p class="eyebrow">SIMPLE & DIRECT</p><h2>How ordering works</h2><div class="steps"><div><b>01</b><h3>Choose your item</h3><p>Browse products and select your size or preferred option.</p></div><div><b>02</b><h3>Send your order</h3><p>Your order details open in WhatsApp for you to review and send.</p></div><div><b>03</b><h3>Confirm with us</h3><p>We confirm availability, delivery fee, total price and safe payment instructions.</p></div></div><p class="safety">Please wait for confirmation before making any payment. Product availability and delivery charges are confirmed on WhatsApp.</p></section>
+
+</main>
+<footer><div class="footer-brand">EASTLEIGH <b>WHOLESALERS</b><p>Fashionable · Wholesale Prices · Quality Always.</p></div><div><b>Need help?</b><p>Contact us directly on WhatsApp</p><a class="whatsapp" href="https://wa.me/254734721068" target="_blank" rel="noopener">☏ WhatsApp: +254 734 721068</a></div><small>© <span id="year"></span> Eastleigh Wholesalers. All rights reserved.</small></footer>
+<div id="cartDrawerMount"></div><div id="chatWidgetMount"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="auth.js"></script><script src="loading.js"></script><script src="app.js"></script>
+</body></html>
